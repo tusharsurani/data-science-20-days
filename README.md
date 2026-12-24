@@ -1,0 +1,32 @@
+# 20 Days of Data Science
+
+Twenty projects that progress from data exploration to an end-to-end ML platform.
+
+**Progress: 0 / 20**
+
+| Day | Project | Level | Skills | Published |
+| --- | --- | --- | --- | --- |
+| 1 | Penguin Data Exploration | Beginner | pandas, matplotlib, EDA | Planned |
+| 2 | Reusable Data Cleaning Pipeline | Beginner | pandas, data quality, testing | Planned |
+| 3 | SQL Analytics on Bike Rentals | Beginner | SQL, SQLite, window functions | Planned |
+| 4 | A/B Test Analysis Toolkit | Beginner | statistics, hypothesis testing, power analysis | Planned |
+| 5 | House Price Regression | Beginner | scikit-learn, regression, cross-validation | Planned |
+| 6 | Marketing Response Classifier | Intermediate | classification, pipelines, cost-based thresholds | Planned |
+| 7 | Customer Segmentation | Intermediate | clustering, RFM, business analysis | Planned |
+| 8 | Daily Demand Forecasting | Intermediate | time series, backtesting | Planned |
+| 9 | SMS Spam Classifier | Intermediate | NLP, TF-IDF, error analysis | Planned |
+| 10 | Interactive Analytics Dashboard | Intermediate | Streamlit, Plotly, data storytelling | Planned |
+| 11 | Credit Default Risk Model | Intermediate | LightGBM, imbalanced data, calibration | Planned |
+| 12 | Model Explainability and Fairness Audit | Intermediate | SHAP, fairness metrics, model cards | Planned |
+| 13 | Movie Recommendation Engine | Advanced | PyTorch, matrix factorization, ranking metrics | Planned |
+| 14 | Causal Inference and Uplift Modelling | Advanced | causal inference, uplift modelling, CUPED, experimentation | Planned |
+| 15 | Semantic Search Engine | Advanced | embeddings, vector search, information retrieval | Planned |
+| 16 | Retail Data Pipeline | Advanced | DuckDB, data validation, data modelling | Planned |
+| 17 | Retail Forecasting with Experiment Tracking | Advanced | LightGBM, MLflow, backtesting, uncertainty | Planned |
+| 18 | Forecast API with Docker | Advanced | FastAPI, Docker, API testing | Planned |
+| 19 | Model Monitoring and Drift Detection | Advanced | MLOps, drift detection, alerting | Planned |
+| 20 | End-to-End Retail Demand Intelligence Platform | Capstone | ML engineering, forecasting, MLOps, experimentation, API, dashboard | Planned |
+
+## About
+
+First versions are generated with Claude Code by a scheduled GitHub workflow, then reviewed and extended by the repository owner. Setup steps are in [SETUP.md](SETUP.md).

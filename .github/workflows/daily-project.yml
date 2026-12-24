@@ -1,0 +1,110 @@
+name: Daily project
+
+on:
+  schedule:
+    # Times are UTC: 08:37 IST, then two retries at 13:37 and 18:37 IST.
+    # A retry does nothing if today's project is already published.
+    - cron: "7 3 * * *"
+    - cron: "7 8 * * *"
+    - cron: "7 13 * * *"
+  workflow_dispatch: # "Run workflow" builds the next project now
+
+concurrency:
+  group: daily-project
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    outputs:
+      build: ${{ steps.next.outputs.build }}
+      day: ${{ steps.next.outputs.day }}
+      folder: ${{ steps.next.outputs.folder }}
+      title: ${{ steps.next.outputs.title }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Pick the next project
+        id: next
+        run: python scripts/roadmap.py next
+
+      - name: Build the project with Claude
+        if: steps.next.outputs.build == 'true'
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          # To use an API key instead, replace the line above with:
+          # anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: |
+            Build the day ${{ steps.next.outputs.day }} project from plan.json.
+            Write it in the folder ${{ steps.next.outputs.folder }}.
+            Follow every rule in CLAUDE.md. Run the code and the tests, and fix
+            any failure before you finish.
+          claude_args: |
+            --max-turns 120
+            --allowedTools "Read,Write,Edit,Glob,Grep,Bash(python:*),Bash(pip:*),Bash(pytest:*),Bash(mkdir:*),Bash(ls:*),Bash(cd:*)"
+
+      - name: Check and test the project in a clean environment
+        if: steps.next.outputs.build == 'true'
+        env:
+          DAY: ${{ steps.next.outputs.day }}
+          FOLDER: ${{ steps.next.outputs.folder }}
+        run: |
+          python scripts/roadmap.py check "$DAY"
+          python -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install -q -r "$FOLDER/requirements.txt" pytest
+          (cd "$FOLDER" && "$RUNNER_TEMP/venv/bin/python" -m pytest -q)
+
+      - name: Save the project
+        if: steps.next.outputs.build == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: project
+          include-hidden-files: true
+          if-no-files-found: error
+          path: |
+            ${{ steps.next.outputs.folder }}/**
+            !${{ steps.next.outputs.folder }}/data/**
+            !**/__pycache__/**
+            !**/.pytest_cache/**
+            !**/.venv/**
+
+  publish:
+    needs: build
+    if: needs.build.outputs.build == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      DAY: ${{ needs.build.outputs.day }}
+      FOLDER: ${{ needs.build.outputs.folder }}
+      TITLE: ${{ needs.build.outputs.title }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: project
+          path: ${{ needs.build.outputs.folder }}
+
+      - name: Publish to GitHub
+        run: |
+          python3 scripts/roadmap.py record "$DAY"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$FOLDER" README.md progress.json
+          git commit -m "Day $DAY: $TITLE"
+          git push
