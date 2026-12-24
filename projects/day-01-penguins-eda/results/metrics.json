@@ -1,0 +1,86 @@
+{
+  "n_rows": 344,
+  "missing": {
+    "bill_length_mm": 2,
+    "bill_depth_mm": 2,
+    "flipper_length_mm": 2,
+    "body_mass_g": 2,
+    "sex": 11
+  },
+  "q1_mass_by_species": {
+    "Adelie": {
+      "count": 151,
+      "mean": 3700.7,
+      "median": 3700.0,
+      "std": 458.6
+    },
+    "Chinstrap": {
+      "count": 68,
+      "mean": 3733.1,
+      "median": 3700.0,
+      "std": 384.3
+    },
+    "Gentoo": {
+      "count": 123,
+      "mean": 5076.0,
+      "median": 5000.0,
+      "std": 504.1
+    }
+  },
+  "q2_flipper_mass_corr": {
+    "pooled": 0.8712017673060113,
+    "Adelie": 0.4682016942179394,
+    "Chinstrap": 0.6415594129316966,
+    "Gentoo": 0.7026665243575184
+  },
+  "q3_bill_corr": {
+    "pooled": -0.2350528703555327,
+    "Adelie": 0.3914916918358763,
+    "Chinstrap": 0.6535362081800427,
+    "Gentoo": 0.6433839465253384
+  },
+  "q3_species_accuracy_bill_only": 0.935672514619883,
+  "q4_dimorphism": [
+    {
+      "species": "Adelie",
+      "ratio": 1.2,
+      "ci_low": 1.169,
+      "ci_high": 1.232,
+      "n_male": 73,
+      "n_female": 73
+    },
+    {
+      "species": "Chinstrap",
+      "ratio": 1.117,
+      "ci_low": 1.074,
+      "ci_high": 1.163,
+      "n_male": 34,
+      "n_female": 34
+    },
+    {
+      "species": "Gentoo",
+      "ratio": 1.172,
+      "ci_low": 1.148,
+      "ci_high": 1.196,
+      "n_male": 61,
+      "n_female": 58
+    }
+  ],
+  "q5_island_species": {
+    "Biscoe": {
+      "Adelie": 44,
+      "Chinstrap": 0,
+      "Gentoo": 124
+    },
+    "Dream": {
+      "Adelie": 56,
+      "Chinstrap": 68,
+      "Gentoo": 0
+    },
+    "Torgersen": {
+      "Adelie": 52,
+      "Chinstrap": 0,
+      "Gentoo": 0
+    }
+  }
+}

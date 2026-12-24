@@ -2,11 +2,11 @@
 
 Twenty projects that progress from data exploration to an end-to-end ML platform.
 
-**Progress: 0 / 20**
+**Progress: 1 / 20**
 
 | Day | Project | Level | Skills | Published |
 | --- | --- | --- | --- | --- |
-| 1 | Penguin Data Exploration | Beginner | pandas, matplotlib, EDA | Planned |
+| 1 | [Penguin Data Exploration](projects/day-01-penguins-eda) | Beginner | pandas, matplotlib, EDA | 2026-12-24 |
 | 2 | Reusable Data Cleaning Pipeline | Beginner | pandas, data quality, testing | Planned |
 | 3 | SQL Analytics on Bike Rentals | Beginner | SQL, SQLite, window functions | Planned |
 | 4 | A/B Test Analysis Toolkit | Beginner | statistics, hypothesis testing, power analysis | Planned |
