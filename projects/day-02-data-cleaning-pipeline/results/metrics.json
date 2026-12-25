@@ -1,0 +1,47 @@
+{
+  "before": {
+    "rows": 891,
+    "columns": 15,
+    "total_missing_cells": 869,
+    "missing_by_column": {
+      "age": 177,
+      "embarked": 2,
+      "deck": 688,
+      "embark_town": 2
+    },
+    "duplicate_rows": 107
+  },
+  "after": {
+    "rows": 891,
+    "columns": 15,
+    "total_missing_cells": 0,
+    "missing_by_column": {},
+    "duplicate_rows": 107
+  },
+  "checks": {
+    "redundant_columns_one_to_one": {
+      "class": true,
+      "alive": true,
+      "embark_town": true
+    },
+    "alone_matches_family_size": true,
+    "adult_male_rows_disagreeing_with_age16_rule": 124,
+    "of_which_age_missing": 124,
+    "zero_fare_rows": 15,
+    "survival_rate_age_missing": 0.294,
+    "survival_rate_age_known": 0.406,
+    "survival_rate_deck_missing": 0.299,
+    "survival_rate_deck_known": 0.67
+  },
+  "validation_after": {
+    "age_out_of_range": 0,
+    "negative_fare": 0,
+    "bad_survived": 0,
+    "bad_pclass": 0,
+    "bad_sex": 0
+  },
+  "age_median_overall_raw": 28.0,
+  "age_median_overall_cleaned": 26.0,
+  "age_std_raw": 14.53,
+  "age_std_cleaned": 13.3
+}
