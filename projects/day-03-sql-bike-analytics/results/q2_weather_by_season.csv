@@ -1,0 +1,13 @@
+season_name,weather_name,days,avg_daily_rentals
+Winter,Clear,111,2811.0
+Winter,Mist/Cloudy,66,2357.0
+Winter,Light rain/snow,4,935.0
+Spring,Clear,113,5549.0
+Spring,Mist/Cloudy,68,4237.0
+Spring,Light rain/snow,3,1169.0
+Summer,Clear,136,5878.0
+Summer,Mist/Cloudy,48,5222.0
+Summer,Light rain/snow,4,2752.0
+Autumn,Clear,103,5044.0
+Autumn,Mist/Cloudy,65,4654.0
+Autumn,Light rain/snow,10,1962.0

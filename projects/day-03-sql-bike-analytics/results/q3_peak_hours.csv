@@ -1,0 +1,7 @@
+day_type,rank,hour,avg_rentals
+Working day,1,17,525.3
+Working day,2,18,492.2
+Working day,3,8,477.0
+Non-working day,1,13,372.7
+Non-working day,2,12,366.3
+Non-working day,3,14,364.6

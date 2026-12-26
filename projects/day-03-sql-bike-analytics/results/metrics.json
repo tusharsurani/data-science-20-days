@@ -1,0 +1,57 @@
+{
+  "rows": {
+    "daily": 731,
+    "hourly": 17379
+  },
+  "queries": 8,
+  "total_rentals_2011": 1243103,
+  "total_rentals_2012": 2049576,
+  "yoy_growth_pct_total": 64.9,
+  "yoy_growth_pct_min_month": 41.3,
+  "yoy_growth_pct_max_month": 157.4,
+  "working_day_peak_hours": [
+    17,
+    18,
+    8
+  ],
+  "non_working_day_peak_hours": [
+    13,
+    12,
+    14
+  ],
+  "casual_share_pct_by_weekday": {
+    "Sun": 31.6,
+    "Mon": 15.5,
+    "Tue": 12.3,
+    "Wed": 12.1,
+    "Thu": 12.7,
+    "Fri": 16.0,
+    "Sat": 32.2
+  },
+  "avg_daily_rentals_by_temp_band": {
+    "1: <5 C": 1438.0,
+    "2: 5-10 C": 1695.0,
+    "3: 10-15 C": 3264.0,
+    "4: 15-20 C": 4192.0,
+    "5: 20-25 C": 5577.0,
+    "6: 25-30 C": 5726.0,
+    "7: 30+ C": 5410.0
+  },
+  "largest_drop_vs_trailing_avg": {
+    "dteday": "2012-10-29",
+    "weather_name": "Light rain/snow",
+    "cnt": 22,
+    "trailing_7d_avg": 7047.0,
+    "pct_vs_trailing": -99.7
+  },
+  "share_of_year_by_end_of_june_pct": {
+    "2011": 42.2,
+    "2012": 45.7
+  },
+  "cross_checks": {
+    "q1_monthly_totals_match": true,
+    "q3_top_working_hour_matches": true,
+    "q5_casual_share_matches": true,
+    "hourly_sums_equal_daily": true
+  }
+}
