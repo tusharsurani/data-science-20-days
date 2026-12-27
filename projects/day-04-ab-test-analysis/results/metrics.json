@@ -1,0 +1,72 @@
+{
+  "data": "SIMULATED (numpy binomial draws), no real data",
+  "seed": 42,
+  "simulations_per_scenario": 20000,
+  "baseline": 0.1,
+  "mde_abs": 0.01,
+  "n_per_arm": 14751,
+  "false_positive_rate_fixed_horizon": 0.04895,
+  "power_simulated": 0.79715,
+  "power_formula": 0.8000065290879338,
+  "ci_coverage": 0.9501,
+  "peeking_false_positive_rate": {
+    "1": 0.04875,
+    "2": 0.0832,
+    "5": 0.14245,
+    "10": 0.19195,
+    "20": 0.25085,
+    "50": 0.3219
+  },
+  "peeking_power": {
+    "1": 0.7983,
+    "2": 0.824,
+    "5": 0.84705,
+    "10": 0.86785,
+    "20": 0.88295,
+    "50": 0.9014
+  },
+  "power_curve": [
+    {
+      "n": 3687,
+      "simulated": 0.296,
+      "analytic": 0.2883209725177604
+    },
+    {
+      "n": 7375,
+      "simulated": 0.511,
+      "analytic": 0.5083883491878645
+    },
+    {
+      "n": 11063,
+      "simulated": 0.6826,
+      "analytic": 0.6794820577339024
+    },
+    {
+      "n": 14751,
+      "simulated": 0.7952,
+      "analytic": 0.8000065290879338
+    },
+    {
+      "n": 18438,
+      "simulated": 0.8782,
+      "analytic": 0.8794604214810113
+    },
+    {
+      "n": 22126,
+      "simulated": 0.933,
+      "analytic": 0.9293960261025146
+    }
+  ],
+  "example_experiment": {
+    "conv_a": 1482,
+    "conv_b": 1608,
+    "rate_a": 0.1004677648972951,
+    "rate_b": 0.1090095586739882,
+    "abs_diff": 0.008541793776693105,
+    "rel_lift": 0.08502024291497974,
+    "z": 2.3956115067177177,
+    "p_value": 0.016592666452635838,
+    "ci_low": 0.001554024813833976,
+    "ci_high": 0.015529562739552232
+  }
+}
