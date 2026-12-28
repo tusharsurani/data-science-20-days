@@ -1,0 +1,106 @@
+{
+  "n_rows": 45211,
+  "n_train": 36168,
+  "n_test": 9043,
+  "positive_rate_train": 0.11698186241981863,
+  "positive_rate_test": 0.11699657193409267,
+  "assumptions": {
+    "call_cost": 1.0,
+    "sale_value": 20.0,
+    "theoretical_threshold_if_calibrated": 0.05,
+    "note": "assumed, not from the dataset"
+  },
+  "models": {
+    "Prior baseline": {
+      "roc_auc": 0.5,
+      "pr_auc": 0.11699657193409267,
+      "cv_roc_auc_train": 0.4998866756755298
+    },
+    "Logistic regression": {
+      "roc_auc": 0.771645677800886,
+      "pr_auc": 0.4110977540059169,
+      "cv_roc_auc_train": 0.7627322409523648
+    },
+    "Gradient boosting": {
+      "roc_auc": 0.8028329938104646,
+      "pr_auc": 0.466888641496858,
+      "cv_roc_auc_train": 0.797236223018748
+    }
+  },
+  "gradient_boosting_with_duration_test_roc_auc": 0.9333117506477764,
+  "economics": {
+    "Logistic regression": {
+      "threshold": 0.04,
+      "test_net_value": 12804.0,
+      "test_calls": 7196,
+      "test_subscriptions_reached": 1000,
+      "oof_net_value_at_threshold": 50595.0
+    },
+    "Gradient boosting": {
+      "threshold": 0.060000000000000005,
+      "test_net_value": 13052.0,
+      "test_calls": 5028,
+      "test_subscriptions_reached": 904,
+      "oof_net_value_at_threshold": 52619.0
+    },
+    "Call nobody": {
+      "test_net_value": 0.0,
+      "test_calls": 0
+    },
+    "Call everyone": {
+      "test_net_value": 12117.0,
+      "test_calls": 9043,
+      "test_subscriptions_reached": 1058
+    },
+    "Default 0.5 threshold (gradient boosting)": {
+      "threshold": 0.5,
+      "test_net_value": 4619.0,
+      "test_calls": 381
+    }
+  },
+  "sale_value_sensitivity": [
+    {
+      "sale_value": 5,
+      "break_even_call_cost_over_value": 0.2,
+      "chosen_threshold": 0.16,
+      "test_net_value": 1602.0,
+      "call_everyone_net_value": -3753.0
+    },
+    {
+      "sale_value": 10,
+      "break_even_call_cost_over_value": 0.1,
+      "chosen_threshold": 0.09,
+      "test_net_value": 4790.0,
+      "call_everyone_net_value": 1537.0
+    },
+    {
+      "sale_value": 20,
+      "break_even_call_cost_over_value": 0.05,
+      "chosen_threshold": 0.060000000000000005,
+      "test_net_value": 13052.0,
+      "call_everyone_net_value": 12117.0
+    },
+    {
+      "sale_value": 40,
+      "break_even_call_cost_over_value": 0.025,
+      "chosen_threshold": 0.03,
+      "test_net_value": 33598.0,
+      "call_everyone_net_value": 33277.0
+    },
+    {
+      "sale_value": 80,
+      "break_even_call_cost_over_value": 0.0125,
+      "chosen_threshold": 0.01,
+      "test_net_value": 75597.0,
+      "call_everyone_net_value": 75597.0
+    }
+  ],
+  "chronological_drift_check": {
+    "positive_rate_train": 0.06726754955901462,
+    "positive_rate_test": 0.3158593231585932,
+    "roc_auc": 0.6990589236017718,
+    "threshold": 0.05,
+    "test_net_value": 45367.0,
+    "call_everyone_net_value": 48078.0
+  }
+}
