@@ -1,0 +1,140 @@
+{
+  "data_audit": {
+    "raw_rows": 1067371,
+    "after_exact_duplicates": 1033036,
+    "after_missing_customer": 797885,
+    "after_returns_and_nonpositive": 779425,
+    "after_non_product_codes": 776577
+  },
+  "snapshot_date": "2011-12-10",
+  "n_customers": 5852,
+  "k": 4,
+  "k_sweep": [
+    {
+      "k": 2,
+      "silhouette": 0.43588845928319314,
+      "inertia": 8560.267944430547,
+      "seed_ari_mean": 0.9954885578632655,
+      "seed_ari_min": 0.9911156661107716
+    },
+    {
+      "k": 3,
+      "silhouette": 0.34634896132542553,
+      "inertia": 6339.483632599678,
+      "seed_ari_mean": 0.9517529906848837,
+      "seed_ari_min": 0.9415629646997281
+    },
+    {
+      "k": 4,
+      "silhouette": 0.3648654104671703,
+      "inertia": 4912.806066019903,
+      "seed_ari_mean": 0.9592855227936736,
+      "seed_ari_min": 0.9200909490842324
+    },
+    {
+      "k": 5,
+      "silhouette": 0.34196898206523885,
+      "inertia": 4093.9974835563235,
+      "seed_ari_mean": 0.9316012996042475,
+      "seed_ari_min": 0.8604656637631245
+    },
+    {
+      "k": 6,
+      "silhouette": 0.33545336593590436,
+      "inertia": 3551.58533246368,
+      "seed_ari_mean": 0.8836616220792941,
+      "seed_ari_min": 0.8025039629711098
+    },
+    {
+      "k": 7,
+      "silhouette": 0.3029105462190586,
+      "inertia": 3182.2895474061906,
+      "seed_ari_mean": 0.7389152683692692,
+      "seed_ari_min": 0.5803330895837854
+    },
+    {
+      "k": 8,
+      "silhouette": 0.2948733091710204,
+      "inertia": 2895.396099523019,
+      "seed_ari_mean": 0.7347713437600343,
+      "seed_ari_min": 0.48730440577382417
+    }
+  ],
+  "segments": {
+    "Champions": {
+      "customers": 1177,
+      "median_recency_days": 16.4396,
+      "median_orders": 13.0,
+      "median_spend": 4909.66,
+      "total_spend": 12499062.14,
+      "share_of_customers": 0.2011,
+      "share_of_revenue": 0.7323,
+      "action": "Reward and retain: early access to new lines, loyalty perks; do not discount."
+    },
+    "At-risk big spenders": {
+      "customers": 1459,
+      "median_recency_days": 179.634,
+      "median_orders": 5.0,
+      "median_spend": 1462.78,
+      "total_spend": 2897022.34,
+      "share_of_customers": 0.2493,
+      "share_of_revenue": 0.1697,
+      "action": "Win back now: personal outreach or account-manager call before they lapse."
+    },
+    "Recent low spenders": {
+      "customers": 1243,
+      "median_recency_days": 23.4979,
+      "median_orders": 3.0,
+      "median_spend": 719.81,
+      "total_spend": 1045055.45,
+      "share_of_customers": 0.2124,
+      "share_of_revenue": 0.0612,
+      "action": "Grow basket size: bundle/threshold offers and a second-order nudge."
+    },
+    "Lapsed low spenders": {
+      "customers": 1973,
+      "median_recency_days": 400.4806,
+      "median_orders": 1.0,
+      "median_spend": 277.91,
+      "total_spend": 627428.04,
+      "share_of_customers": 0.3371,
+      "share_of_revenue": 0.0368,
+      "action": "Cheap reactivation only: one low-cost email, then suppress from campaigns."
+    }
+  },
+  "stability": {
+    "seed_ari_mean": 0.9537404708631019,
+    "seed_ari_min": 0.9181434302661623,
+    "subsample_ari_mean": 0.9581287258154793,
+    "subsample_ari_min": 0.8918942732113676
+  },
+  "baseline_vs_kmeans_ari": 0.4387654639866786,
+  "temporal_check": {
+    "cutoff": "2011-06-13",
+    "horizon_days": 180,
+    "segments": {
+      "At-risk big spenders": {
+        "customers": 1469,
+        "pct_active_next_180d": 0.5521,
+        "mean_future_spend": 474.1457
+      },
+      "Champions (1)": {
+        "customers": 710,
+        "pct_active_next_180d": 0.6915,
+        "mean_future_spend": 535.2534
+      },
+      "Champions (2)": {
+        "customers": 812,
+        "pct_active_next_180d": 0.9261,
+        "mean_future_spend": 3737.3635
+      },
+      "Lapsed low spenders": {
+        "customers": 1961,
+        "pct_active_next_180d": 0.2636,
+        "mean_future_spend": 197.5078
+      }
+    },
+    "future_spend_eta2_kmeans": 0.052517335929168914,
+    "future_spend_eta2_quantile_baseline": 0.025436672411808654
+  }
+}
