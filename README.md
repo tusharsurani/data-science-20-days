@@ -2,7 +2,7 @@
 
 Twenty projects that progress from data exploration to an end-to-end ML platform.
 
-**Progress: 7 / 20**
+**Progress: 8 / 20**
 
 | Day | Project | Level | Skills | Published |
 | --- | --- | --- | --- | --- |
@@ -13,7 +13,7 @@ Twenty projects that progress from data exploration to an end-to-end ML platform
 | 5 | [House Price Regression](projects/day-05-house-price-regression) | Beginner | scikit-learn, regression, cross-validation | 2026-12-28 |
 | 6 | [Marketing Response Classifier](projects/day-06-bank-marketing-classifier) | Intermediate | classification, pipelines, cost-based thresholds | 2026-12-29 |
 | 7 | [Customer Segmentation](projects/day-07-customer-segmentation) | Intermediate | clustering, RFM, business analysis | 2026-12-30 |
-| 8 | Daily Demand Forecasting | Intermediate | time series, backtesting | Planned |
+| 8 | [Daily Demand Forecasting](projects/day-08-bike-demand-forecast) | Intermediate | time series, backtesting | 2026-12-31 |
 | 9 | SMS Spam Classifier | Intermediate | NLP, TF-IDF, error analysis | Planned |
 | 10 | Interactive Analytics Dashboard | Intermediate | Streamlit, Plotly, data storytelling | Planned |
 | 11 | Credit Default Risk Model | Intermediate | LightGBM, imbalanced data, calibration | Planned |
