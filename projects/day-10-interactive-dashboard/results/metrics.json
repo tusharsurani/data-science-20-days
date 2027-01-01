@@ -1,0 +1,30 @@
+{
+  "rows": 731,
+  "date_min": "2011-01-01",
+  "date_max": "2012-12-31",
+  "kpis_all_days": {
+    "days": 731,
+    "total_rentals": 3292679.0,
+    "avg_daily": 4504.3488372093025,
+    "peak_day_rentals": 8714.0,
+    "registered_share_pct": 81.16983161735475
+  },
+  "avg_daily_by_year": {
+    "2011": 3405.7616438356163,
+    "2012": 5599.934426229508
+  },
+  "year_growth_pct": 64.42531838260952,
+  "casual_share_pct_working": 13.229963226473451,
+  "casual_share_pct_weekend": 31.664682200488073,
+  "avg_daily_by_weather": {
+    "Clear": 4876.7861771058315,
+    "Light rain/snow": 1803.2857142857142,
+    "Mist/cloudy": 4035.862348178138
+  },
+  "days_by_weather": {
+    "Clear": 463,
+    "Light rain/snow": 21,
+    "Mist/cloudy": 247
+  },
+  "temp_cnt_correlation": 0.627494009033492
+}
