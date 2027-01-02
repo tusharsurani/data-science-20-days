@@ -2,7 +2,7 @@
 
 Twenty projects that progress from data exploration to an end-to-end ML platform.
 
-**Progress: 10 / 20**
+**Progress: 11 / 20**
 
 | Day | Project | Level | Skills | Published |
 | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ Twenty projects that progress from data exploration to an end-to-end ML platform
 | 8 | [Daily Demand Forecasting](projects/day-08-bike-demand-forecast) | Intermediate | time series, backtesting | 2026-12-31 |
 | 9 | [SMS Spam Classifier](projects/day-09-spam-text-classifier) | Intermediate | NLP, TF-IDF, error analysis | 2027-01-01 |
 | 10 | [Interactive Analytics Dashboard](projects/day-10-interactive-dashboard) | Intermediate | Streamlit, Plotly, data storytelling | 2027-01-02 |
-| 11 | Credit Default Risk Model | Intermediate | LightGBM, imbalanced data, calibration | Planned |
+| 11 | [Credit Default Risk Model](projects/day-11-credit-default-risk) | Intermediate | LightGBM, imbalanced data, calibration | 2027-01-03 |
 | 12 | Model Explainability and Fairness Audit | Intermediate | SHAP, fairness metrics, model cards | Planned |
 | 13 | Movie Recommendation Engine | Advanced | PyTorch, matrix factorization, ranking metrics | Planned |
 | 14 | Causal Inference and Uplift Modelling | Advanced | causal inference, uplift modelling, CUPED, experimentation | Planned |

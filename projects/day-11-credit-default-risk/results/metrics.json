@@ -1,0 +1,149 @@
+{
+  "n_rows": 30000,
+  "test_default_rate": 0.22116666666666668,
+  "assumptions": {
+    "gain_per_good_account": 1.0,
+    "loss_per_default": 5.0,
+    "note": "assumed, not from the dataset"
+  },
+  "models_raw": {
+    "Prior (dummy)": {
+      "roc_auc": 0.5,
+      "pr_auc": 0.22116666666666668,
+      "brier": 0.17225197530864197,
+      "ece": 5.555555555555869e-05
+    },
+    "Logistic regression": {
+      "roc_auc": 0.7584848649531669,
+      "pr_auc": 0.5214236636237444,
+      "brier": 0.13892056374691902,
+      "ece": 0.010545060884071358
+    },
+    "LightGBM": {
+      "roc_auc": 0.7895488537383301,
+      "pr_auc": 0.5788156839112728,
+      "brier": 0.1315349578409785,
+      "ece": 0.009932876441277836
+    },
+    "LightGBM (class-weighted)": {
+      "roc_auc": 0.7904684529494985,
+      "pr_auc": 0.578375470700416,
+      "brier": 0.17341965147530455,
+      "ece": 0.19068557323167046
+    }
+  },
+  "models_calibrated": {
+    "Logistic regression + isotonic": {
+      "roc_auc": 0.7566655824453551,
+      "pr_auc": 0.5026545814049231,
+      "brier": 0.13909860179559516,
+      "ece": 0.016347080632914124
+    },
+    "Logistic regression + Platt": {
+      "roc_auc": 0.7584848649531669,
+      "pr_auc": 0.5214236636237444,
+      "brier": 0.13912273478032333,
+      "ece": 0.017766387692861485
+    },
+    "LightGBM + isotonic": {
+      "roc_auc": 0.7881057159319736,
+      "pr_auc": 0.5590905982489547,
+      "brier": 0.13234111937050436,
+      "ece": 0.0156621544969434
+    },
+    "LightGBM + Platt": {
+      "roc_auc": 0.7895488537383301,
+      "pr_auc": 0.5788156839112728,
+      "brier": 0.13162489908595307,
+      "ece": 0.012056127952412512
+    },
+    "LightGBM (class-weighted) + isotonic": {
+      "roc_auc": 0.7889315410192852,
+      "pr_auc": 0.558013446900885,
+      "brier": 0.1317986041776381,
+      "ece": 0.014168987866183527
+    },
+    "LightGBM (class-weighted) + Platt": {
+      "roc_auc": 0.7904684529494985,
+      "pr_auc": 0.578375470700416,
+      "brier": 0.13165343246838332,
+      "ece": 0.013765562962174967
+    }
+  },
+  "policy_main": {
+    "approve_all": -1962.0,
+    "reject_all": 0.0,
+    "logistic_at_break_even": 1264.0,
+    "lightgbm_calibrated_at_break_even": 1399.0,
+    "lightgbm_raw_at_break_even": 1430.0,
+    "lightgbm_weighted_platt_at_break_even": 1461.0,
+    "lightgbm_weighted_raw_at_break_even": 611.0,
+    "break_even_pd": 0.16666666666666666,
+    "lightgbm_raw_tuned_cutoff_on_cal": 1338.0,
+    "tuned_cutoff_value": 0.12335614034779427,
+    "approval_rate_lightgbm_calibrated": 0.45416666666666666,
+    "approval_rate_logistic": 0.6306666666666667
+  },
+  "policy_sensitivity_by_loss_ratio": {
+    "1": {
+      "approve_all": 3346.0,
+      "reject_all": 0.0,
+      "logistic_at_break_even": 3545.0,
+      "lightgbm_calibrated_at_break_even": 3604.0,
+      "lightgbm_raw_at_break_even": 3607.0,
+      "lightgbm_weighted_platt_at_break_even": 3609.0,
+      "lightgbm_weighted_raw_at_break_even": 3245.0,
+      "break_even_pd": 0.5
+    },
+    "2": {
+      "approve_all": 2019.0,
+      "reject_all": 0.0,
+      "logistic_at_break_even": 2822.0,
+      "lightgbm_calibrated_at_break_even": 2909.0,
+      "lightgbm_raw_at_break_even": 2901.0,
+      "lightgbm_weighted_platt_at_break_even": 2909.0,
+      "lightgbm_weighted_raw_at_break_even": 2006.0,
+      "break_even_pd": 0.3333333333333333
+    },
+    "3": {
+      "approve_all": 692.0,
+      "reject_all": 0.0,
+      "logistic_at_break_even": 2213.0,
+      "lightgbm_calibrated_at_break_even": 2323.0,
+      "lightgbm_raw_at_break_even": 2320.0,
+      "lightgbm_weighted_platt_at_break_even": 2313.0,
+      "lightgbm_weighted_raw_at_break_even": 1315.0,
+      "break_even_pd": 0.25
+    },
+    "5": {
+      "approve_all": -1962.0,
+      "reject_all": 0.0,
+      "logistic_at_break_even": 1264.0,
+      "lightgbm_calibrated_at_break_even": 1399.0,
+      "lightgbm_raw_at_break_even": 1430.0,
+      "lightgbm_weighted_platt_at_break_even": 1461.0,
+      "lightgbm_weighted_raw_at_break_even": 611.0,
+      "break_even_pd": 0.16666666666666666
+    },
+    "8": {
+      "approve_all": -5943.0,
+      "reject_all": 0.0,
+      "logistic_at_break_even": 317.0,
+      "lightgbm_calibrated_at_break_even": 816.0,
+      "lightgbm_raw_at_break_even": 801.0,
+      "lightgbm_weighted_platt_at_break_even": 761.0,
+      "lightgbm_weighted_raw_at_break_even": 189.0,
+      "break_even_pd": 0.1111111111111111
+    },
+    "12": {
+      "approve_all": -11251.0,
+      "reject_all": 0.0,
+      "logistic_at_break_even": 96.0,
+      "lightgbm_calibrated_at_break_even": 315.0,
+      "lightgbm_raw_at_break_even": 239.0,
+      "lightgbm_weighted_platt_at_break_even": 299.0,
+      "lightgbm_weighted_raw_at_break_even": 60.0,
+      "break_even_pd": 0.07692307692307693
+    }
+  }
+}
